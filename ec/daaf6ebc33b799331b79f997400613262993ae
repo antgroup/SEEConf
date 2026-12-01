@@ -1,0 +1,28 @@
+"2026/AI 创新体验/6.乔杨：从内部工具到商业化产品-QMuse的产品演进与实践.pdf"
+  h_15c7359be8727b 2-3
+"2026/SEE Next/1.朝凯：AI 时代下，普通人也能享受创造的乐趣.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/2.石骆：小萨，从连接到共事，主动式 Agent 的设计与 PA 架构思考.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/3.桐童、靴猫：企业级 Vibe 应用平台，下一代全栈理念助力从一周排期到一小时上线.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/4.严松：AI 时代的跨平台选择，使用 GPUI 打造丝滑体验.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/5.黄霸：从意图识别到主动服务.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/6.义谋：Sante-Live：数字化"望闻问切"的音视频智能体架构.pdf"
+  h_15c7359be8727b 1-3
+"2026/SEE Next/7.闻冰：AI Native 组织通往无人驾驶之路.pdf"
+  h_15c7359be8727b 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ecdaaf6ebc33b799331b79f997400613262993ae",
+  "prompts": {},
+  "humans": {
+    "h_15c7359be8727b": {
+      "author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}

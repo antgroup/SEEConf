@@ -1,0 +1,19 @@
+README.md
+  s_a4bb5d9313ec17::t_eb854b34436f56 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ccb8ed46e9cb155a5f7075a4c21151ab1f8ed159",
+  "prompts": {},
+  "sessions": {
+    "s_a4bb5d9313ec17": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "acea0b6a-7519-4119-85c6-34548f31c223",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}

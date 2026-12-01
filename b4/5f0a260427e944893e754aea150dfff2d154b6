@@ -1,0 +1,26 @@
+README.md
+  s_a4bb5d9313ec17::t_c7158e8c068caf 34,36
+  s_a4bb5d9313ec17::t_73a431c67799a5 42
+  s_a4bb5d9313ec17::t_30f32db353ce07 26-28
+  s_a4bb5d9313ec17::t_b2ebef474a0813 37-41
+  s_a4bb5d9313ec17::t_29c80c805730f2 23-25
+  s_a4bb5d9313ec17::t_be6fa6f9d6a893 29-33
+  s_a4bb5d9313ec17::t_629bbe0d5473eb 35
+  s_a4bb5d9313ec17::t_855bfd0f64c7fd 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b45f0a260427e944893e754aea150dfff2d154b6",
+  "prompts": {},
+  "sessions": {
+    "s_a4bb5d9313ec17": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "acea0b6a-7519-4119-85c6-34548f31c223",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}
